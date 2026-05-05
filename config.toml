@@ -1,0 +1,48 @@
+baseURL = "https://makebetter.top/"
+languageCode = "zh-CN"
+defaultContentLanguage = "zh"
+title = "makebetter.top"
+theme = "PaperMod"
+paginate = 10
+enableRobotsTXT = true
+
+[params]
+  author = "huangshanxiaoyao"
+  description = "个人博客 · 随笔 · 工具"
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowShareButtons = false
+  ShowToc = true
+  TocOpen = false
+
+  [params.homeInfoParams]
+    Title = "你好 👋"
+    Content = "这里是我的个人博客，记录随笔、技术思考，以及一些自己做的小工具和游戏。"
+
+  [[params.socialIcons]]
+    name = "github"
+    url = "https://github.com/huangshanxiaoyao"
+
+[menu]
+  [[menu.main]]
+    identifier = "blog"
+    name = "博客"
+    url = "/posts/"
+    weight = 10
+  [[menu.main]]
+    identifier = "projects"
+    name = "项目"
+    url = "/projects/"
+    weight = 20
+  [[menu.main]]
+    identifier = "about"
+    name = "关于"
+    url = "/about/"
+    weight = 30
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
